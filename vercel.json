@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf",
+      "destination": "/ShiftEduTech_Full_Stack_Java_RoadMap_2027.pdf",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
