@@ -268,9 +268,9 @@ export default function Courses() {
             href={SITE_CONFIG.roadmapPdfPath}
             target="_blank"
             rel="noopener noreferrer"
-            onClick={() => trackEvent('roadmap_download', { asset: 'fsj_roadmap_2026_pdf' })}
+            onClick={() => trackEvent('roadmap_download', { asset: 'fsj_roadmap_2027_pdf' })}
             className="group relative inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-orange-500 via-orange-600 to-amber-500 px-8 py-4 font-extrabold text-white shadow-lg shadow-orange-300/60 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-orange-400/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300"
-            aria-label="Download the Full Stack Java Roadmap 2026 PDF"
+            aria-label="Download the Full Stack Java Roadmap 2027 PDF"
           >
             <span className="absolute inset-0 rounded-full bg-white/20 opacity-0 transition-opacity duration-300 group-hover:opacity-100" aria-hidden="true" />
             <FileText className="relative z-10 h-5 w-5 group-hover:scale-110 transition-transform" aria-hidden="true" />

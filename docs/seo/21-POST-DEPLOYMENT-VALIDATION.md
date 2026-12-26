@@ -24,7 +24,7 @@ Verify each returns `200 OK` over HTTPS with valid Content-Type:
 - `https://javacourse.melmaatech.in/llms.txt`
 - `https://javacourse.melmaatech.in/og-image.png`
 - `https://javacourse.melmaatech.in/favicon.png`
-- `https://javacourse.melmaatech.in/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf`
+- `https://javacourse.melmaatech.in/ShiftEduTech_Full_Stack_Java_RoadMap_2027.pdf`
 
 ## 3. Functional & Third-Party Embeds
 - Hard-refresh homepage: full React UI renders (not the `Loading…` shell).

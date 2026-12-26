@@ -12,7 +12,7 @@
 - Added `twitter:url`, `<link rel="manifest" href="/site.webmanifest" />`, and `public/site.webmanifest`.
 - Updated `public/robots.txt` to explicitly allow `Googlebot`, `Bingbot`, `OAI-SearchBot`, and `PerplexityBot`, with a clear policy note on AI training tokens (`GPTBot`, `Google-Extended`).
 - Created optional, strictly factual `public/llms.txt`.
-- Updated `public/sitemap.xml` `<lastmod>` to `2026-12-26`.
+- Updated `public/sitemap.xml` `<lastmod>` to `2027-12-26`.
 
 ### 3. Structured Data
 - Consolidated 3 separate JSON-LD blocks into one unified `@graph` connecting `WebSite`, `ImageObject`, `WebPage`, `EducationalOrganization` + `LocalBusiness`, `Person`, `Course` (with `CourseInstance` for both onsite & online), and `FAQPage` (8 items matching `src/data/faqs.ts`).

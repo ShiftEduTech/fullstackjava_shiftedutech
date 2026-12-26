@@ -37,7 +37,7 @@ Header `NAV_ITEMS` currently omits `placement` and `contact` from the link list;
 | `src/assets/trainer-rama-chandra-rao.webp` | About trainer photo |
 | `src/assets/projects/*.webp` | Project card images |
 | `public/og-image.png` | Open Graph / Twitter share image |
-| `public/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` | Courses roadmap download |
+| `public/ShiftEduTech_Full_Stack_Java_RoadMap_2027.pdf` | Courses roadmap download |
 
 Regenerate WebPs: `npm run optimize:assets`
 

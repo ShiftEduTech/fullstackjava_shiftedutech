@@ -113,7 +113,7 @@ export default function Footer() {
                   className="inline-flex items-center gap-2 hover:text-orange-400 transition-colors"
                 >
                   <FileText className="h-4 w-4 text-orange-400 flex-shrink-0" aria-hidden="true" />
-                  <span>Full Stack Java Roadmap 2026 (PDF)</span>
+                  <span>Full Stack Java Roadmap 2027 (PDF)</span>
                 </a>
               </li>
               <li className="flex items-center gap-4 pt-1">

@@ -1,6 +1,6 @@
 # 23 — Research Sources
 
-> All external references verified via public web search on `2026-12-26`.
+> All external references verified via public web search on `2027-12-26`.
 
 ## Official Search Engine & Web Platform Documentation
 - **Google Search Central — AI features / AI Overviews & AI Mode:** `https://developers.google.com/search/docs/appearance/ai-features`
@@ -12,7 +12,7 @@
 - **Bing Webmaster Guidelines & IndexNow:** `https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a` & `https://www.indexnow.org/`
 - **Core Web Vitals thresholds (web.dev, 75th percentile):** `https://web.dev/articles/vitals`
 
-## Public Market / Competitor Sources (Inspected `2026-12-26`)
+## Public Market / Competitor Sources (Inspected `2027-12-26`)
 - Hyderabad KPHB / Kondapur / Madhapur: Vcube Software Solutions (`vcubesoftsolutions.com`), Srish Technologies (`srishsoft.com`), Prakalpana Technologies (`prakalpana.com`), Cloud Vision Technologies (`cloudvisiontechnologies.com`), SSSIT Solutions (`sssit.info`), Quality Thought.
 - Eluru / AP market: TechYuva Computers (`techyuvaeluru.in`), Talent Computer Institute (Justdial/IndiaMART listings), CodeBegun (`codebegun.com`), MS Soft Technologies (`mssofttechnologies.com`), Apponix (`apponix.com`).
 

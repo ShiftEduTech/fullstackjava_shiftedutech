@@ -308,7 +308,7 @@ function runAssetAndManifestChecks() {
     'public/sitemap.xml',
     'public/site.webmanifest',
     'public/llms.txt',
-    'public/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf',
+    'public/ShiftEduTech_Full_Stack_Java_RoadMap_2027.pdf',
   ];
   for (const f of requiredPublic) {
     if (existsSync(path.join(ROOT, f)) && statSync(path.join(ROOT, f)).size > 0) {
@@ -318,7 +318,7 @@ function runAssetAndManifestChecks() {
     }
   }
 
-  const pdfSizeMB = statSync(path.join(ROOT, 'public/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf')).size / (1024 * 1024);
+  const pdfSizeMB = statSync(path.join(ROOT, 'public/ShiftEduTech_Full_Stack_Java_RoadMap_2027.pdf')).size / (1024 * 1024);
   if (pdfSizeMB > 5) {
     warn(`Roadmap PDF is ${pdfSizeMB.toFixed(2)} MB (>5 MB); consider compressing and updating shift.melmaatech.in inside the PDF.`);
   }

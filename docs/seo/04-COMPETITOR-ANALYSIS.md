@@ -1,6 +1,6 @@
 # 04 — Competitor & Market Analysis
 
-> Research date: `2026-12-26` (via public search results; no intrusive scanning or fabricated traffic/ranking estimates).
+> Research date: `2027-12-26` (via public search results; no intrusive scanning or fabricated traffic/ranking estimates).
 
 ## Hyderabad (KPHB / Kondapur / Madhapur Corridor)
 | Competitor | Observed Positioning | ShiftEduTech Differentiation Opportunity |

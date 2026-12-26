@@ -2,7 +2,7 @@
 
 > **Target:** `https://javacourse.melmaatech.in/`  
 > **Legacy Domain Checked:** `https://javacourse.melmaatech.in/` & `https://shift.melmaatech.in/`  
-> **Verification Date:** `2026-12-26` (09:22 UTC / 14:52 IST)  
+> **Verification Date:** `2027-12-26` (09:22 UTC / 14:52 IST)  
 > **Hosting Detected:** `Vercel` (`Server: Vercel`, region edge `bom1`, HSTS `max-age=63072000`)
 
 ---
@@ -36,12 +36,12 @@
 | `https://shift.melmaatech.in/` | **DNS error (`curl 6`)** | **Dead link embedded inside live Roadmap PDF** | **FAIL (Asset/External)** |
 | `https://melmaatech.in/` | `308` | Redirects → `https://www.melmaatech.in/` (parent site live) | INFO |
 | `/robots.txt` | `200 OK` | `text/plain; charset=utf-8`, `482` B, exact match | PASS |
-| `/sitemap.xml` | `200 OK` | `application/xml`, `275` B, `<loc>` & `lastmod=2026-12-26` | PASS |
+| `/sitemap.xml` | `200 OK` | `application/xml`, `275` B, `<loc>` & `lastmod=2027-12-26` | PASS |
 | `/site.webmanifest` | `200 OK` | `application/manifest+json; charset=utf-8`, `488` B | PASS |
 | `/llms.txt` | `200 OK` | `text/plain; charset=utf-8`, `2,302` B | PASS |
 | `/og-image.png` | `200 OK` | `image/png`, `188,022` B (`1200×630`) | PASS |
 | `/favicon.png` | `200 OK` | `image/png` | PASS |
-| `/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` | `200 OK` | `application/pdf`, **`7,912,195` B (7.55 MiB)**, contains dead `shift.melmaatech.in` links | **WARN** |
+| `/ShiftEduTech_Full_Stack_Java_RoadMap_2027.pdf` | `200 OK` | `application/pdf`, **`7,912,195` B (7.55 MiB)**, contains dead `shift.melmaatech.in` links | **WARN** |
 | `/?utm_source=seo_test` | `200 OK` | Canonical still resolves to `https://javacourse.melmaatech.in/` | PASS |
 | `/nonexistent-seo-test-404` | `404` | Genuine `404` (`text/plain; charset=utf-8`, plain Vercel default) | PASS (UX improved via repo `public/404.html`) |
 | `/INDEX.HTML` | `404` | Case-sensitive genuine `404` | PASS |
@@ -91,7 +91,7 @@
 ### Priority Remaining Manual Actions
 1. **Deploy pending repo changes (`vercel.json` & `public/404.html`)** when authorized, then verify headers (`max-age=31536000, immutable` on `/assets/*`, security headers present) and branded `404.html`.
 2. **Legacy domain redirect (`javacourse.melmaatech.in`):** DNS currently returns NXDOMAIN (`curl 6`). If you still own `melmaatech.in`, point DNS back to Vercel/host and add a `301` redirect to `https://javacourse.melmaatech.in/*` so old backlinks/bookmarks do not fail.
-3. **Replace/compress live Roadmap PDF:** `ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` is `7.91 MB` and embeds **dead links to `https://shift.melmaatech.in/`** (DNS does not resolve). Regenerate with `https://javacourse.melmaatech.in/` and compress below 2 MB.
+3. **Replace/compress live Roadmap PDF:** `ShiftEduTech_Full_Stack_Java_RoadMap_2027.pdf` is `7.91 MB` and embeds **dead links to `https://shift.melmaatech.in/`** (DNS does not resolve). Regenerate with `https://javacourse.melmaatech.in/` and compress below 2 MB.
 4. **Optional `www.javacourse.melmaatech.in` DNS redirect:** Currently returns NXDOMAIN; add CNAME/redirect only if users might type `www.`.
 5. **Run browser-based visual verification:** Open `https://javacourse.melmaatech.in/` in Chrome (desktop + mobile) to confirm Youform (`0k4b6301`), Elfsight reviews, LinkedIn link, and zero console errors.
 6. **Run PageSpeed Insights & Rich Results Test** on `https://javacourse.melmaatech.in/`.

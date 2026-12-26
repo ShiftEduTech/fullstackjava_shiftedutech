@@ -15,7 +15,7 @@ All 8 sections are linked with real crawlable `<a href="#sectionId">` elements (
 | `#contact` | `Book Demo` CTA | Book Demo | Hero `Join Demo Class`, Courses `Enroll Now` |
 
 ## External & Resource Links
-- Roadmap PDF (`/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf`) linked from both `Courses.tsx` and `Footer.tsx`.
+- Roadmap PDF (`/ShiftEduTech_Full_Stack_Java_RoadMap_2027.pdf`) linked from both `Courses.tsx` and `Footer.tsx`.
 - Google Maps (`https://share.google/AoRNyJz3Xge8wSQ73`) linked from `Contact.tsx` and `Footer.tsx`.
 - Verified LinkedIn & Instagram profiles linked from `About.tsx` and `Footer.tsx`.
 

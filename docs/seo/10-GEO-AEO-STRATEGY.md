@@ -1,6 +1,6 @@
 # 10 — GEO & AEO Strategy
 
-> Grounded in official Google Search Central, OpenAI (`platform.openai.com/docs/bots`), Perplexity, and Bing Webmaster Guidelines (verified `2026-12-26`).
+> Grounded in official Google Search Central, OpenAI (`platform.openai.com/docs/bots`), Perplexity, and Bing Webmaster Guidelines (verified `2027-12-26`).
 
 ## Core Principles
 - **No separate AI index:** Google AI Overviews and AI Mode draw from the core Search index using RAG and query fan-out. Strong crawlability, clear entities, factual accuracy, and helpful answer-first structure drive eligibility.

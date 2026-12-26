@@ -1,6 +1,6 @@
 # 07 — Technical SEO Audit
 
-> Audited on: `2026-12-26`  
+> Audited on: `2027-12-26`  
 > Scope: Full repository (`index.html`, `src/`, `public/`, `scripts/`, `package.json`, `vite.config.ts`)
 
 ## Findings by Severity
@@ -10,7 +10,7 @@
 | **T-01** | **P0** | Legacy production domain `javacourse.melmaatech.in` across metadata, JSON-LD, `robots.txt`, `sitemap.xml`, and docs | 14 refs in `index.html`, `robots.txt`, `sitemap.xml`, `.cursor/skills/...` | **Fixed** → `https://javacourse.melmaatech.in/` |
 | **T-02** | **P0** | Factual mismatch in `<noscript>` fallback (`95% Placement Rate`, `Microservices`, `Tailwind`, `AWS, Docker & Cloud`) not matching visible React app | `index.html` pre-change `<noscript>` | **Fixed** — aligned 100% with visible React sections & added `id="main-content"` |
 | **T-03** | **P1** | Client-side-only rendering (`<div id="root">` light shell) limits non-JS AI crawlers & preview bots | `index.html` + React CSR | **Partially mitigated** via factual `<noscript>` parity + `llms.txt`; full SSR/prerender documented as roadmap item |
-| **T-04** | **P1** | Roadmap PDF is **7.91 MB** and still contains `shift.melmaatech.in` / `https://shift.melmaatech.in/` | `public/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` | **Pending owner action** (binary asset — left unmodified) |
+| **T-04** | **P1** | Roadmap PDF is **7.91 MB** and still contains `shift.melmaatech.in` / `https://shift.melmaatech.in/` | `public/ShiftEduTech_Full_Stack_Java_RoadMap_2027.pdf` | **Pending owner action** (binary asset — left unmodified) |
 | **T-05** | **P1** | Incomplete structured data: missing `WebSite`, `WebPage`, `ImageObject`, `sameAs`, `hasMap`, `courseMode: ["onsite","online"]`, dangling/duplicate `@id` graphs | `index.html` pre-change JSON-LD | **Fixed** — unified `@graph` with all 7 entities & verified `@id` resolution |
 | **T-06** | **P1** | `FAQPage` JSON-LD had only 5 FAQs; missing curriculum, class mode, and internship certificate answers | `index.html` & `src/components/FAQ.tsx` | **Fixed** — single source of truth (`src/data/faqs.ts`) with 8 FAQs mirrored & script-verified |
 | **T-07** | **P2** | Obsolete meta tags (`keywords`, `revisit-after`, `rating`) present in `index.html` | `index.html` lines 18–19, 31–32 | **Fixed** — removed |

@@ -10,7 +10,7 @@
 |---|---|---|
 | `WebSite` | `#website` | Site identity, `inLanguage: en-IN`, `publisher -> #organization` |
 | `ImageObject` | `#og-image` | `1200×630` branded share image (`og-image.png`) |
-| `WebPage` | `#webpage` | Primary page, `dateModified: 2026-12-26`, `mainEntity -> #fullstack-java-course` |
+| `WebPage` | `#webpage` | Primary page, `dateModified: 2027-12-26`, `mainEntity -> #fullstack-java-course` |
 | `EducationalOrganization`, `LocalBusiness` | `#organization` | ShiftEduTech NAP, `foundingDate: 2017`, `founder`, `sameAs`, `hasMap`, `address` (Hyderabad + Eluru), `areaServed`, 2 `contactPoint`s |
 | `Person` | `#founder` | Rama Chandra Rao Polamarasetti, `worksFor -> #organization`, verified `sameAs` |
 | `Course` | `#fullstack-java-course` | 16 `teaches` skills matching `Courses.tsx`, `inLanguage: ["en","te"]`, 2 `CourseInstance`s (`courseMode: ["onsite","online"]`, `courseWorkload: "P4M"`), `FreeTrial` `Offer` (`price: "0"`, `INR`) |

@@ -30,7 +30,7 @@ ShiftEduTech offers a 4-month Full Stack Java course with placement assistance i
 ## Official Links
 - Website: https://javacourse.melmaatech.in/
 - Book Demo: https://javacourse.melmaatech.in/#contact
-- Curriculum Roadmap PDF: https://javacourse.melmaatech.in/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf
+- Curriculum Roadmap PDF: https://javacourse.melmaatech.in/ShiftEduTech_Full_Stack_Java_RoadMap_2027.pdf
 - LinkedIn: https://www.linkedin.com/company/ShiftEduTech/
 - Instagram: https://www.instagram.com/ShiftEduTech/
 - Google Maps: https://share.google/AoRNyJz3Xge8wSQ73

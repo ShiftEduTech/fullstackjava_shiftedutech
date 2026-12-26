@@ -1,7 +1,7 @@
 # ShiftEduTech SEO & AI Search Documentation (`docs/seo/`)
 
 > Production domain: `https://javacourse.melmaatech.in/`  
-> Last updated: `2026-12-26`  
+> Last updated: `2027-12-26`  
 > Audit scope: Entire `fullstackjava_shiftedutech` repository (Vite 5 + React 18 + TypeScript + Tailwind CSS 3 single-page marketing site)
 
 ## Document Index

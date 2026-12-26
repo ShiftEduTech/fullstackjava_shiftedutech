@@ -15,7 +15,7 @@ export const SITE_CONFIG = {
   ogImageWidth: 1200,
   ogImageHeight: 630,
   logoUrl: 'https://javacourse.melmaatech.in/favicon.png',
-  roadmapPdfPath: '/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf',
+  roadmapPdfPath: '/ShiftEduTech_Full_Stack_Java_RoadMap_2027.pdf',
   locale: 'en_IN',
   languages: ['en', 'te'] as const,
   foundingYear: '2017',

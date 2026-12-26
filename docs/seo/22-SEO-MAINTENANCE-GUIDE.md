@@ -16,7 +16,7 @@ npm run seo:sitemap    # validate sitemap.xml and robots.txt
 
 ## Monthly / Quarterly Cadence
 - **Monthly:** Check GSC indexing/errors, review GBP Q&A & new reviews, verify Youform & Elfsight load cleanly.
-- **Quarterly:** Refresh curriculum modules/roadmap (`2026` → `2027` only when updated), re-run PageSpeed Insights, verify zero broken external links, review AI Overviews / Search Console queries.
+- **Quarterly:** Refresh curriculum modules/roadmap (`2027` → `2027` only when updated), re-run PageSpeed Insights, verify zero broken external links, review AI Overviews / Search Console queries.
 
 ## Optional CI Workflow Snippet (GitHub Actions)
 ```yaml

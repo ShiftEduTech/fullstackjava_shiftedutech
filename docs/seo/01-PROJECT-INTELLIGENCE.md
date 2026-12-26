@@ -19,14 +19,14 @@
 - **Third-Party Embeds:**
   - Youform (`0k4b6301`, `https://app.youform.com/embed.js`) — lazy-loaded via `useLoadScriptWhenVisible`
   - Elfsight Google Reviews (`elfsight-app-f570c807-818f-408f-a96c-19426a43e8d1`, `https://elfsightcdn.com/platform.js`) — lazy-loaded via `useLoadScriptWhenVisible`
-- **Static Public Assets:** `favicon.png` (500×500), `og-image.png` (1200×630), `robots.txt`, `sitemap.xml`, `site.webmanifest`, `llms.txt`, `ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` (7.91 MB)
+- **Static Public Assets:** `favicon.png` (500×500), `og-image.png` (1200×630), `robots.txt`, `sitemap.xml`, `site.webmanifest`, `llms.txt`, `ShiftEduTech_Full_Stack_Java_RoadMap_2027.pdf` (7.91 MB)
 
 ## Business Model & Conversion Goals
 1. **Primary Conversion:** Book a 3-day free demo class (Youform embed at `#contact`).
 2. **Secondary Conversions:**
    - Direct phone call (`tel:+919640591713`)
    - Email inquiry (`support@melmaa.com` / `hr.shiftedutech@gmail.com`)
-   - Roadmap PDF download (`/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf`)
+   - Roadmap PDF download (`/ShiftEduTech_Full_Stack_Java_RoadMap_2027.pdf`)
    - Google Maps visit (`https://share.google/AoRNyJz3Xge8wSQ73`)
    - Social profile discovery (LinkedIn / Instagram)
 3. **Revenue Model:** Tuition enrollment after the 3 free demo classes and counseling (exact fees are shared during counseling; not listed publicly).
