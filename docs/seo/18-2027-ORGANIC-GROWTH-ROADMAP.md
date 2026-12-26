@@ -2,13 +2,13 @@
 
 ## Phase 1 — Days 1–7 (Post-Deploy Stabilization)
 - Deploy current build to `https://javacourse.melmaatech.in/`.
-- Enable `301` redirect from `https://javacourse.melmaa.tech/*` → `https://javacourse.melmaatech.in/*`.
+- Enable `301` redirect from `https://javacourse.melmaatech.in/*` → `https://javacourse.melmaatech.in/*`.
 - Verify GSC + Bing Webmaster Tools + submit `sitemap.xml` + run Rich Results Test.
 - Verify Youform (`0k4b6301`) & Elfsight Google Reviews render on the new domain.
 - Set `VITE_GA_MEASUREMENT_ID` if ready and test events in GA4 DebugView.
 
 ## Phase 2 — Days 8–30 (Local & Asset Foundation)
-- Compress `ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` (< 2 MB), update `shift.melmaa.tech` inside it, and publish a 2027-ready version when curriculum refreshes.
+- Compress `ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` (< 2 MB), update `shift.melmaatech.in` inside it, and publish a 2027-ready version when curriculum refreshes.
 - Update Google Business Profile (Hyderabad & Eluru where eligible), LinkedIn, Instagram, and existing directory listings to `https://javacourse.melmaatech.in/`.
 - Collect genuine student reviews (ongoing).
 

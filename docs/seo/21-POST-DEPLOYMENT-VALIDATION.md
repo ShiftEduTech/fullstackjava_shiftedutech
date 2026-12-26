@@ -1,7 +1,7 @@
 # 21 — Post-Deployment Validation
 
 ## 1. Old → New Domain Permanent Redirect (301)
-Configure at the host serving `javacourse.melmaa.tech` (preserving paths & query params):
+Configure at the host serving `javacourse.melmaatech.in` (preserving paths & query params):
 - **Vercel (`vercel.json` on old domain project):**
   ```json
   { "redirects": [{ "source": "/:path*", "destination": "https://javacourse.melmaatech.in/:path*", "permanent": true }] }

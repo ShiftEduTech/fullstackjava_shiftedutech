@@ -10,7 +10,7 @@
    - Canonical matches `https://javacourse.melmaatech.in/`
    - Page is indexable (no `noindex`, HTTP `200 OK`)
    - Click **Request Indexing**.
-6. If `javacourse.melmaa.tech` is also verified in GSC, configure **Settings → Change of Address** *after* the 301 redirect is live.
+6. If `javacourse.melmaatech.in` is also verified in GSC, configure **Settings → Change of Address** *after* the 301 redirect is live.
 7. Monitor:
    - **Performance** (including generative AI / AI Overviews reporting where available in your account)
    - **Core Web Vitals** (real-user CrUX once traffic threshold is met)

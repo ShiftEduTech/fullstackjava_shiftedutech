@@ -16,7 +16,7 @@
 | `dist/assets/shiftedutech-logo-*.png` | 5.72 kB (opt) | — | `-78%` from 25.62 kB, fixed `width={116} height={48}` |
 | `dist/favicon.png` | 8.95 kB (opt) | — | `-65%` from 25.52 kB |
 | `dist/og-image.png` | 183.57 kB (opt) | — | `-10%` from 202.33 kB (`1200×630`) |
-| `dist/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` | **7.55 MiB (7.91 MB)** | — | **Flagged**: compress & update `shift.melmaa.tech` |
+| `dist/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` | **7.55 MiB (7.91 MB)** | — | **Flagged**: compress & update `shift.melmaatech.in` |
 
 - Image optimizer saved **64.17 kB / 494.83 kB (~13%)** across bundled raster images.
 - Lazy chunks isolate `Courses` (12.61 kB), `Contact` (7.07 kB), `Projects` (5.97 kB), `Footer` (5.59 kB), `Placement` (4.93 kB), `FAQ` (4.09 kB), `Testimonials` (1.46 kB).
@@ -29,5 +29,5 @@
 - **Lighthouse (Lab) / Field CrUX:** **Not Measured** in this CLI environment (`chrome.exe`, `msedge.exe`, and `lighthouse` CLI were not available in PATH). Measure via PageSpeed Insights / Chrome DevTools after deploying to `https://javacourse.melmaatech.in/`.
 
 ## Recommended Next Perf Win
-1. Compress `ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` (target < 1.5–2 MB) and replace `shift.melmaa.tech` links inside it.
+1. Compress `ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` (target < 1.5–2 MB) and replace `shift.melmaatech.in` links inside it.
 2. Check live LCP & INP in PageSpeed Insights (mobile & desktop) with Elfsight/Youform active.

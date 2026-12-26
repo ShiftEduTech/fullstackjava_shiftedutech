@@ -3,7 +3,7 @@
 ## Summary of Implemented Changes
 
 ### 1. Domain & Canonical Architecture
-- Migrated `https://javacourse.melmaa.tech/` → `https://javacourse.melmaatech.in/` across `index.html`, `public/robots.txt`, `public/sitemap.xml`, `.cursor/skills/shiftedutech-website/SKILL.md`, and `.cursor/skills/shiftedutech-website/reference.md`.
+- Migrated `https://javacourse.melmaatech.in/` → `https://javacourse.melmaatech.in/` across `index.html`, `public/robots.txt`, `public/sitemap.xml`, `.cursor/skills/shiftedutech-website/SKILL.md`, and `.cursor/skills/shiftedutech-website/reference.md`.
 - Created centralized `src/config/site.ts` containing verified brand, domain, OG image, contact, location, and social profile values.
 
 ### 2. Metadata, Manifest & Crawlers

@@ -31,3 +31,4 @@
 | [21-POST-DEPLOYMENT-VALIDATION.md](21-POST-DEPLOYMENT-VALIDATION.md) | Host redirect rules, live HTTP checks, third-party embed verification |
 | [22-SEO-MAINTENANCE-GUIDE.md](22-SEO-MAINTENANCE-GUIDE.md) | Ongoing maintenance cadence, CI snippet, and regression prevention |
 | [23-RESEARCH-SOURCES.md](23-RESEARCH-SOURCES.md) | Official docs & public sources cited, with verification dates |
+| [LIVE-PRODUCTION-SEO-VERIFICATION.md](LIVE-PRODUCTION-SEO-VERIFICATION.md) | Independent live HTTP/header/bundle audit of `https://javacourse.melmaatech.in/` |
