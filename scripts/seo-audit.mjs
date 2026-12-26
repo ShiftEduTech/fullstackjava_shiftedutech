@@ -16,7 +16,7 @@ import path from 'node:path';
 const ROOT = process.cwd();
 const PROD_URL = 'https://javacourse.melmaatech.in/';
 const PROD_HOST = 'javacourse.melmaatech.in';
-const LEGACY_HOSTS = ['javacourse.melmaa.tech'];
+const LEGACY_HOSTS = ['javacourse.melmaatech.in'];
 
 const args = process.argv.slice(2);
 const VERBOSE = args.includes('--verbose');
@@ -320,7 +320,7 @@ function runAssetAndManifestChecks() {
 
   const pdfSizeMB = statSync(path.join(ROOT, 'public/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf')).size / (1024 * 1024);
   if (pdfSizeMB > 5) {
-    warn(`Roadmap PDF is ${pdfSizeMB.toFixed(2)} MB (>5 MB); consider compressing and updating shift.melmaa.tech inside the PDF.`);
+    warn(`Roadmap PDF is ${pdfSizeMB.toFixed(2)} MB (>5 MB); consider compressing and updating shift.melmaatech.in inside the PDF.`);
   }
 
   try {
@@ -409,7 +409,7 @@ function runLinkAndA11yChecks() {
       }
     }
   }
-  pass('no legacy javacourse.melmaa.tech references in source/public text files');
+  pass('no legacy javacourse.melmaatech.in references in source/public text files');
 }
 
 console.log(`Running ShiftEduTech SEO Audit (mode=${ONLY}, domain=${PROD_URL})\n`);

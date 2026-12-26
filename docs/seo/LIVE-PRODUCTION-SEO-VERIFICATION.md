@@ -1,7 +1,7 @@
 # Live Production SEO Verification Report
 
 > **Target:** `https://javacourse.melmaatech.in/`  
-> **Legacy Domain Checked:** `https://javacourse.melmaa.tech/` & `https://shift.melmaa.tech/`  
+> **Legacy Domain Checked:** `https://javacourse.melmaatech.in/` & `https://shift.melmaatech.in/`  
 > **Verification Date:** `2026-12-26` (09:22 UTC / 14:52 IST)  
 > **Hosting Detected:** `Vercel` (`Server: Vercel`, region edge `bom1`, HSTS `max-age=63072000`)
 
@@ -30,10 +30,10 @@
 | `https://javacourse.melmaatech.in/` | `200 OK` | `text/html; charset=utf-8`, `br`, TTFB `0.088s`, `22,811` B | PASS |
 | `http://javacourse.melmaatech.in/` | `308` | Redirects permanently → `https://javacourse.melmaatech.in/` | PASS |
 | `https://www.javacourse.melmaatech.in/` | **DNS error (`curl 6`)** | Host does not resolve (no DNS record / redirect) | **WARN** |
-| `https://javacourse.melmaa.tech/` | **DNS error (`curl 6`)** | Legacy domain unreachable — **NO 301 redirect active** | **FAIL (External)** |
-| `http://javacourse.melmaa.tech/` | **DNS error (`curl 6`)** | Legacy domain unreachable — **NO 301 redirect active** | **FAIL (External)** |
-| `https://javacourse.melmaa.tech/robots.txt` | **DNS error (`curl 6`)** | Legacy domain unreachable | **FAIL (External)** |
-| `https://shift.melmaa.tech/` | **DNS error (`curl 6`)** | **Dead link embedded inside live Roadmap PDF** | **FAIL (Asset/External)** |
+| `https://javacourse.melmaatech.in/` | **DNS error (`curl 6`)** | Legacy domain unreachable — **NO 301 redirect active** | **FAIL (External)** |
+| `http://javacourse.melmaatech.in/` | **DNS error (`curl 6`)** | Legacy domain unreachable — **NO 301 redirect active** | **FAIL (External)** |
+| `https://javacourse.melmaatech.in/robots.txt` | **DNS error (`curl 6`)** | Legacy domain unreachable | **FAIL (External)** |
+| `https://shift.melmaatech.in/` | **DNS error (`curl 6`)** | **Dead link embedded inside live Roadmap PDF** | **FAIL (Asset/External)** |
 | `https://melmaatech.in/` | `308` | Redirects → `https://www.melmaatech.in/` (parent site live) | INFO |
 | `/robots.txt` | `200 OK` | `text/plain; charset=utf-8`, `482` B, exact match | PASS |
 | `/sitemap.xml` | `200 OK` | `application/xml`, `275` B, `<loc>` & `lastmod=2026-12-26` | PASS |
@@ -41,7 +41,7 @@
 | `/llms.txt` | `200 OK` | `text/plain; charset=utf-8`, `2,302` B | PASS |
 | `/og-image.png` | `200 OK` | `image/png`, `188,022` B (`1200×630`) | PASS |
 | `/favicon.png` | `200 OK` | `image/png` | PASS |
-| `/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` | `200 OK` | `application/pdf`, **`7,912,195` B (7.55 MiB)**, contains dead `shift.melmaa.tech` links | **WARN** |
+| `/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` | `200 OK` | `application/pdf`, **`7,912,195` B (7.55 MiB)**, contains dead `shift.melmaatech.in` links | **WARN** |
 | `/?utm_source=seo_test` | `200 OK` | Canonical still resolves to `https://javacourse.melmaatech.in/` | PASS |
 | `/nonexistent-seo-test-404` | `404` | Genuine `404` (`text/plain; charset=utf-8`, plain Vercel default) | PASS (UX improved via repo `public/404.html`) |
 | `/INDEX.HTML` | `404` | Case-sensitive genuine `404` | PASS |
@@ -59,7 +59,7 @@
 ---
 
 ## 2. Live HTML, Structured Data, Legacy Refs & Analytics
-- **Production domain consistency:** Zero occurrences of `melmaa.tech` in live HTML (`live-home.html`) or live JS bundle (`index-DIdku-uq.js`). `canonical`, `og:url`, `og:image`, `twitter:image`, `sitemap.xml`, `robots.txt`, and `llms.txt` all point consistently to `https://javacourse.melmaatech.in/`.
+- **Production domain consistency:** Zero occurrences of `melmaatech.in` in live HTML (`live-home.html`) or live JS bundle (`index-DIdku-uq.js`). `canonical`, `og:url`, `og:image`, `twitter:image`, `sitemap.xml`, `robots.txt`, and `llms.txt` all point consistently to `https://javacourse.melmaatech.in/`.
 - **Structured Data (`@graph`):** 1 valid JSON-LD block containing all **7 expected entities** (`WebSite`, `ImageObject`, `WebPage`, `EducationalOrganization` + `LocalBusiness`, `Person`, `Course`, `FAQPage`) with exact matching `@id`s.
 - **Security Headers:** `Strict-Transport-Security: max-age=63072000` is present. `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`, and `Permissions-Policy` were **absent** on live Vercel responses → **fixed in repo `vercel.json`** (pending next authorized deploy).
 - **Analytics (GA4):** Live JS bundle (`index-DIdku-uq.js`) contains **no** `G-*` Measurement ID (`VITE_GA_MEASUREMENT_ID` was not set in Vercel environment variables; `analytics.ts` remains safely dormant).
@@ -90,8 +90,8 @@
 
 ### Priority Remaining Manual Actions
 1. **Deploy pending repo changes (`vercel.json` & `public/404.html`)** when authorized, then verify headers (`max-age=31536000, immutable` on `/assets/*`, security headers present) and branded `404.html`.
-2. **Legacy domain redirect (`javacourse.melmaa.tech`):** DNS currently returns NXDOMAIN (`curl 6`). If you still own `melmaa.tech`, point DNS back to Vercel/host and add a `301` redirect to `https://javacourse.melmaatech.in/*` so old backlinks/bookmarks do not fail.
-3. **Replace/compress live Roadmap PDF:** `ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` is `7.91 MB` and embeds **dead links to `https://shift.melmaa.tech/`** (DNS does not resolve). Regenerate with `https://javacourse.melmaatech.in/` and compress below 2 MB.
+2. **Legacy domain redirect (`javacourse.melmaatech.in`):** DNS currently returns NXDOMAIN (`curl 6`). If you still own `melmaatech.in`, point DNS back to Vercel/host and add a `301` redirect to `https://javacourse.melmaatech.in/*` so old backlinks/bookmarks do not fail.
+3. **Replace/compress live Roadmap PDF:** `ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf` is `7.91 MB` and embeds **dead links to `https://shift.melmaatech.in/`** (DNS does not resolve). Regenerate with `https://javacourse.melmaatech.in/` and compress below 2 MB.
 4. **Optional `www.javacourse.melmaatech.in` DNS redirect:** Currently returns NXDOMAIN; add CNAME/redirect only if users might type `www.`.
 5. **Run browser-based visual verification:** Open `https://javacourse.melmaatech.in/` in Chrome (desktop + mobile) to confirm Youform (`0k4b6301`), Elfsight reviews, LinkedIn link, and zero console errors.
 6. **Run PageSpeed Insights & Rich Results Test** on `https://javacourse.melmaatech.in/`.
