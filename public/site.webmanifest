@@ -1,0 +1,17 @@
+{
+  "name": "ShiftEduTech – Full Stack Java Course",
+  "short_name": "ShiftEduTech",
+  "description": "4-month Full Stack Java course in Hyderabad (Kondapur/KPHB) and Eluru with 4+ real-time projects, placement assistance, and 3 free demo classes.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#f97316",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "500x500",
+      "type": "image/png"
+    }
+  ]
+}

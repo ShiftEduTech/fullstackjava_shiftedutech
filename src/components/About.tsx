@@ -1,5 +1,7 @@
 import { Users, Briefcase, GraduationCap, Linkedin, Instagram } from 'lucide-react';
 import trainerImg from '../assets/trainer-rama-chandra-rao.webp';
+import { SITE_CONFIG } from '../config/site';
+import { trackEvent } from '../utils/analytics';
 
 // Stat cards data — avoids repetition of card markup
 const STATS = [
@@ -80,6 +82,7 @@ export default function About() {
                       width={256}
                       height={256}
                       loading="lazy"
+                      decoding="async"
                     />
                   </div>
                 </div>
@@ -94,18 +97,20 @@ export default function About() {
                 {/* Social links */}
                 <div className="flex w-full justify-center space-x-4 border-t border-white/20 pt-6">
                   <a
-                    href="https://linkedin.com/in/ramachandraraop"
+                    href={SITE_CONFIG.social.founderLinkedin}
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={() => trackEvent('social_click', { network: 'linkedin', profile: 'founder' })}
                     className="rounded-2xl border border-white/30 bg-white/10 p-3 text-white/90 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-[#0A66C2] hover:text-white"
                     aria-label="Rama Chandra Rao on LinkedIn (opens in new tab)"
                   >
                     <Linkedin className="h-5 w-5" aria-hidden="true" />
                   </a>
                   <a
-                    href="https://www.instagram.com/ramesh7._/"
+                    href={SITE_CONFIG.social.founderInstagram}
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={() => trackEvent('social_click', { network: 'instagram', profile: 'founder' })}
                     className="rounded-2xl border border-white/30 bg-white/10 p-3 text-white/90 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-gradient-to-tr hover:from-[#FD1D1D] hover:via-[#E1306C] hover:to-[#C13584] hover:text-white"
                     aria-label="Rama Chandra Rao on Instagram (opens in new tab)"
                   >
@@ -171,9 +176,10 @@ export default function About() {
               </div>
               <div className="flex gap-4 w-full sm:w-auto">
                 <a
-                  href="https://www.linkedin.com/company/ShiftEduTech/"
+                  href={SITE_CONFIG.social.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackEvent('social_click', { network: 'linkedin', profile: 'brand' })}
                   className="flex flex-1 items-center justify-center rounded-xl border border-white/20 bg-white/10 px-6 py-4 text-white transition-all hover:-translate-y-0.5 hover:bg-[#0A66C2] sm:flex-none"
                   aria-label="ShiftEduTech on LinkedIn (opens in new tab)"
                 >
@@ -181,9 +187,10 @@ export default function About() {
                   <span className="hidden sm:inline font-bold text-sm">LinkedIn</span>
                 </a>
                 <a
-                  href="https://www.instagram.com/ShiftEduTech/"
+                  href={SITE_CONFIG.social.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackEvent('social_click', { network: 'instagram', profile: 'brand' })}
                   className="flex flex-1 items-center justify-center rounded-xl border border-white/20 bg-white/10 px-6 py-4 text-white transition-all hover:-translate-y-0.5 hover:bg-gradient-to-tr hover:from-[#FD1D1D] hover:via-[#E1306C] hover:to-[#C13584] sm:flex-none"
                   aria-label="ShiftEduTech on Instagram (opens in new tab)"
                 >

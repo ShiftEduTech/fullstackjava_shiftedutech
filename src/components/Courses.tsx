@@ -7,6 +7,8 @@ import {
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { scrollToSection } from '../utils/scrollToSection';
+import { SITE_CONFIG } from '../config/site';
+import { trackEvent } from '../utils/analytics';
 
 // ── Types ──────────────────────────────────────────────────────────────────
 
@@ -168,6 +170,28 @@ export default function Courses() {
           </p>
         </div>
 
+        {/* ── Program At a Glance (Answer-first summary for learners & search engines) ── */}
+        <dl className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-12">
+          {[
+            { term: 'Duration', detail: '4 Months (Mon–Sat)' },
+            { term: 'Schedule', detail: '2+ Hours Daily' },
+            { term: 'Modes', detail: 'Classroom & Live Online' },
+            { term: 'Locations', detail: 'Hyderabad & Eluru' },
+            { term: 'Projects', detail: '4+ Real-time Apps' },
+            { term: 'Free Demo', detail: '3 Free Demo Classes' },
+          ].map(({ term, detail }) => (
+            <div
+              key={term}
+              className="rounded-2xl border border-orange-100 bg-white px-4 py-4 text-center shadow-sm"
+            >
+              <dt className="text-xs font-bold uppercase tracking-wider text-orange-600 mb-1">
+                {term}
+              </dt>
+              <dd className="text-sm font-bold text-gray-900">{detail}</dd>
+            </div>
+          ))}
+        </dl>
+
         {/* ── Quick Info Cards ── */}
         <div className="grid md:grid-cols-2 gap-8 mb-12">
           {[
@@ -241,9 +265,10 @@ export default function Courses() {
         {/* ── Roadmap CTA ── */}
         <div className="flex justify-center mb-16">
           <a
-            href="/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf"
+            href={SITE_CONFIG.roadmapPdfPath}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => trackEvent('roadmap_download', { asset: 'fsj_roadmap_2026_pdf' })}
             className="group relative inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-orange-500 via-orange-600 to-amber-500 px-8 py-4 font-extrabold text-white shadow-lg shadow-orange-300/60 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-orange-400/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300"
             aria-label="Download the Full Stack Java Roadmap 2026 PDF"
           >
@@ -320,7 +345,10 @@ export default function Courses() {
 
           <div className="relative z-10 flex-shrink-0">
             <button
-              onClick={() => scrollToSection('contact')}
+              onClick={() => {
+                trackEvent('cta_click', { cta: 'courses_enroll_now', destination: 'contact' });
+                scrollToSection('contact');
+              }}
               className="bg-white text-orange-600 px-10 py-5 rounded-xl hover:shadow-2xl transition font-black text-lg inline-block hover:scale-105"
               aria-label="Enroll now in the Full Stack Java Internship"
             >

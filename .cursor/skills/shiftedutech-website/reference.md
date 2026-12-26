@@ -68,13 +68,13 @@ Regenerate WebPs: `npm run optimize:assets`
 - [ ] Claim/verify GBP for Hyderabad (Kondapur/KPHB)
 - [ ] Claim/verify GBP for Eluru if applicable
 - [ ] NAP matches site: phone `+91 96405 91713`, email `support@melmaa.com`, locations KPHB/Kondapur + Eluru
-- [ ] Website field set to `https://javacourse.melmaa.tech/`
+- [ ] Website field set to `https://javacourse.melmaatech.in/`
 - [ ] Categories: e.g. Computer training school / Educational institution
 - [ ] Upload photos; enable and respond to reviews
 
 ### Google Search Console
-- [ ] Property for `https://javacourse.melmaa.tech/`
-- [ ] Submit `https://javacourse.melmaa.tech/sitemap.xml`
+- [ ] Property for `https://javacourse.melmaatech.in/`
+- [ ] Submit `https://javacourse.melmaatech.in/sitemap.xml`
 - [ ] URL Inspection on homepage — indexable
 - [ ] Rich Results Test: Course + FAQPage JSON-LD
 - [ ] Monitor Core Web Vitals after deploy (LCP should not depend on Pexels/Google Fonts)

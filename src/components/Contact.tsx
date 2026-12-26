@@ -1,6 +1,8 @@
 import { useRef } from 'react';
 import { Mail, Phone, MapPin, CheckCircle, Star, ArrowRight } from 'lucide-react';
 import { useLoadScriptWhenVisible } from '../utils/useLoadScriptWhenVisible';
+import { SITE_CONFIG } from '../config/site';
+import { trackEvent } from '../utils/analytics';
 
 // ── Constants ──────────────────────────────────────────────────────────────
 
@@ -19,8 +21,8 @@ const DEMO_BENEFITS = [
 const CONTACT_ITEMS = [
   {
     id: 'phone',
-    href: 'tel:+919640591713',
-    label: 'Call Us at +91 96405 91713',
+    href: SITE_CONFIG.contact.phoneHref,
+    label: `Call Us at ${SITE_CONFIG.contact.phoneDisplay}`,
     icon: Phone,
     iconBg: 'bg-orange-100',
     iconColor: 'text-orange-600',
@@ -28,13 +30,14 @@ const CONTACT_ITEMS = [
     iconBorder: 'border-orange-200',
     arrowHoverColor: 'group-hover:text-orange-600',
     tag: 'Call Us',
-    value: '+91 96405 91713',
+    value: SITE_CONFIG.contact.phoneDisplay,
     valueClass: 'text-lg font-black text-gray-900',
+    eventName: 'phone_click',
   },
   {
     id: 'support-email',
-    href: 'mailto:support@melmaa.com',
-    label: 'Email support at support@melmaa.com',
+    href: SITE_CONFIG.contact.supportEmailHref,
+    label: `Email support at ${SITE_CONFIG.contact.supportEmail}`,
     icon: Mail,
     iconBg: 'bg-blue-100',
     iconColor: 'text-blue-600',
@@ -42,13 +45,14 @@ const CONTACT_ITEMS = [
     iconBorder: 'border-blue-200',
     arrowHoverColor: 'group-hover:text-blue-600',
     tag: 'Support Email',
-    value: 'support@melmaa.com',
+    value: SITE_CONFIG.contact.supportEmail,
     valueClass: 'text-sm font-black text-gray-900 truncate',
+    eventName: 'email_click',
   },
   {
     id: 'hr-email',
-    href: 'mailto:hr.shiftedutech@gmail.com',
-    label: 'Email HR at hr.shiftedutech@gmail.com',
+    href: SITE_CONFIG.contact.hrEmailHref,
+    label: `Email HR at ${SITE_CONFIG.contact.hrEmail}`,
     icon: Mail,
     iconBg: 'bg-pink-100',
     iconColor: 'text-pink-600',
@@ -56,12 +60,13 @@ const CONTACT_ITEMS = [
     iconBorder: 'border-pink-200',
     arrowHoverColor: 'group-hover:text-pink-600',
     tag: 'HR Email',
-    value: 'hr.shiftedutech@gmail.com',
+    value: SITE_CONFIG.contact.hrEmail,
     valueClass: 'text-sm font-black text-gray-900 truncate',
+    eventName: 'email_click',
   },
   {
     id: 'location',
-    href: 'https://share.google/AoRNyJz3Xge8wSQ73',
+    href: SITE_CONFIG.contact.mapsUrl,
     label: 'View ShiftEduTech location on Google Maps',
     icon: MapPin,
     iconBg: 'bg-emerald-100',
@@ -70,10 +75,11 @@ const CONTACT_ITEMS = [
     iconBorder: 'border-emerald-200',
     arrowHoverColor: 'group-hover:text-emerald-600',
     tag: 'Visit Us',
-    value: 'KPHB – Hyderabad & Eluru – AP',
+    value: SITE_CONFIG.contact.locationsSummary,
     valueClass: 'text-sm font-black text-gray-900',
     target: '_blank',
     rel: 'noopener noreferrer',
+    eventName: 'map_click',
   },
 ] as const;
 
@@ -150,6 +156,7 @@ export default function Contact() {
                     key={item.id}
                     href={item.href}
                     aria-label={item.label}
+                    onClick={() => trackEvent(item.eventName, { contact_id: item.id })}
                     {...(isExternal
                       ? { target: item.target, rel: item.rel }
                       : {})}

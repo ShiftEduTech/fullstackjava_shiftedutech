@@ -1,33 +1,7 @@
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
-
-const FAQS = [
-  {
-    question: 'How long is the Full Stack Java course at ShiftEduTech?',
-    answer:
-      'The Full Stack Java program is 4 months long and covers Core Java, frameworks, frontend skills, real-time projects, and interview preparation for placement.',
-  },
-  {
-    question: 'Does ShiftEduTech provide placement support for Java students?',
-    answer:
-      'Yes. ShiftEduTech provides placement support including resume preparation, mock interviews, and guidance to help students pursue Java developer roles after the course.',
-  },
-  {
-    question: 'What are the prerequisites for the Full Stack Java course?',
-    answer:
-      'No prior professional Java experience is required. The course is designed for beginners and career switchers who are ready to learn consistently for 4 months.',
-  },
-  {
-    question: 'What are the fees for the Full Stack Java course in Hyderabad?',
-    answer:
-      'Course fees are shared during counseling after your free demo classes. You can attend 3 free demo sessions with no upfront payment before deciding to enroll.',
-  },
-  {
-    question: 'Can I attend a free demo class before joining?',
-    answer:
-      'Yes. ShiftEduTech offers 3 free demo classes at its Hyderabad (Kondapur/KPHB) and Eluru locations. Book a demo online or call +91 96405 91713.',
-  },
-] as const;
+import { FAQS } from '../data/faqs';
+import { trackEvent } from '../utils/analytics';
 
 export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
@@ -53,7 +27,7 @@ export default function FAQ() {
             </span>
           </h2>
           <p className="text-lg text-gray-600 font-medium">
-            Quick answers about duration, placement, prerequisites, fees, and free demo classes.
+            Quick answers about duration, placement, prerequisites, curriculum, fees, and free demo classes.
           </p>
         </div>
 
@@ -69,22 +43,30 @@ export default function FAQ() {
                 className="rounded-2xl border border-orange-100 bg-orange-50/40 overflow-hidden"
                 role="listitem"
               >
-                <button
-                  id={buttonId}
-                  type="button"
-                  className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-bold text-gray-900 hover:bg-orange-50 transition-colors"
-                  aria-expanded={isOpen}
-                  aria-controls={panelId}
-                  onClick={() => setOpenIndex(isOpen ? null : index)}
-                >
-                  <span>{faq.question}</span>
-                  <ChevronDown
-                    className={`h-5 w-5 flex-shrink-0 text-orange-600 transition-transform duration-300 ${
-                      isOpen ? 'rotate-180' : ''
-                    }`}
-                    aria-hidden="true"
-                  />
-                </button>
+                <h3 className="m-0">
+                  <button
+                    id={buttonId}
+                    type="button"
+                    className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left text-base font-bold text-gray-900 hover:bg-orange-50 transition-colors"
+                    aria-expanded={isOpen}
+                    aria-controls={panelId}
+                    onClick={() => {
+                      const nextOpen = isOpen ? null : index;
+                      setOpenIndex(nextOpen);
+                      if (nextOpen !== null) {
+                        trackEvent('faq_open', { faq_index: index });
+                      }
+                    }}
+                  >
+                    <span>{faq.question}</span>
+                    <ChevronDown
+                      className={`h-5 w-5 flex-shrink-0 text-orange-600 transition-transform duration-300 ${
+                        isOpen ? 'rotate-180' : ''
+                      }`}
+                      aria-hidden="true"
+                    />
+                  </button>
+                </h3>
                 <div
                   id={panelId}
                   role="region"

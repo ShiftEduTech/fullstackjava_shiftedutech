@@ -5,12 +5,12 @@ description: >-
   (Vite + React + TypeScript + Tailwind). Use when editing sections,
   SEO/meta, navigation, contact form embed, course content, placement
   copy, or styling in this repo; or when the user mentions ShiftEduTech,
-  javacourse.melmaa.tech, Book Demo, or Youform.
+  javacourse.melmaatech.in, Book Demo, or Youform.
 ---
 
 # ShiftEduTech Website
 
-Marketing single-page site for ShiftEduTech’s Full Stack Java course with placement (Hyderabad / Eluru). Live URL: `https://javacourse.melmaa.tech/`.
+Marketing single-page site for ShiftEduTech’s Full Stack Java course with placement (Hyderabad / Eluru). Live URL: `https://javacourse.melmaatech.in/`.
 
 ## Stack
 
@@ -84,7 +84,7 @@ Primary SEO lives in `index.html` (title, description, OG/Twitter, canonical, JS
 1. Update visible copy in the relevant component.
 2. Update matching meta + JSON-LD in `index.html`.
 3. Update `public/sitemap.xml` `lastmod` if the page meaningfully changed.
-4. Keep canonical / og URLs on `https://javacourse.melmaa.tech/`.
+4. Keep canonical / og URLs on `https://javacourse.melmaatech.in/`.
 
 Key facts currently marketed (verify before inventing new stats):
 

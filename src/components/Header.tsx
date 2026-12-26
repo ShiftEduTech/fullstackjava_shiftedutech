@@ -56,7 +56,7 @@ export default function Header() {
               src={logoImg}
               alt="ShiftEduTech logo"
               className="h-10 md:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
-              width={160}
+              width={116}
               height={48}
             />
           </a>

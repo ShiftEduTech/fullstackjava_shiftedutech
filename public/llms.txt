@@ -1,0 +1,41 @@
+# ShiftEduTech — Full Stack Java Course
+
+> Optional experimental summary file for AI retrieval agents. Not a Google ranking signal.
+> Canonical URL: https://javacourse.melmaatech.in/
+
+## About
+ShiftEduTech offers a 4-month Full Stack Java course with placement assistance in Hyderabad (Kondapur/KPHB) and Eluru, Andhra Pradesh, with live classroom (offline) and online classes.
+
+## Key Facts
+- Founding Mentor & Lead Trainer: Rama Chandra Rao Polamarasetti (7+ years experience, 2500+ students trained, 20+ college workshops)
+- Founded: 2017
+- Duration: 4 months (Monday to Saturday, 2+ hours per day)
+- Modes: Classroom (offline) & Live Online
+- Locations: Hyderabad (Kondapur / KPHB, Telangana) and Eluru (Andhra Pradesh)
+- Demo Offer: 3 free demo classes with no upfront payment
+- Certification: Internship Offer Letter on enrollment; Internship Certificate on completion
+- Languages: English, Telugu
+
+## Curriculum
+- Backend & Frameworks: Core Java, Advanced Java, Swings & AWT, Servlets & JSP, Spring Framework, Spring Boot, REST API Development
+- Frontend (UI): HTML5, CSS3, Responsive Design, JavaScript basics, UI/UX fundamentals
+- Databases: MySQL, Oracle, Supabase, SQL Queries & Joins
+- Developer Tools: Git & GitHub, JDK/Eclipse/VS Code/STS, Apache Tomcat, Maven, Gradle, Debugging & Testing, Agile basics
+- AI Productivity Tools: Cursor & Antigravity IDEs, Lovable, Bolt.new, Vercel deployments, Prompt Engineering
+- Projects: 4+ real-time projects (CLI app, Desktop Swing/JavaFX app, Static portfolio website, Dynamic E-commerce full stack app)
+
+## Placement Assistance
+- Resume building, mock interviews, interview preparation, LinkedIn profile optimization, and company referrals (100% placement assistance; candidates remain responsible for applications and interview performance).
+
+## Official Links
+- Website: https://javacourse.melmaatech.in/
+- Book Demo: https://javacourse.melmaatech.in/#contact
+- Curriculum Roadmap PDF: https://javacourse.melmaatech.in/ShiftEduTech_Full_Stack_Java_RoadMap_2026.pdf
+- LinkedIn: https://www.linkedin.com/company/ShiftEduTech/
+- Instagram: https://www.instagram.com/ShiftEduTech/
+- Google Maps: https://share.google/AoRNyJz3Xge8wSQ73
+
+## Contact
+- Phone: +91 96405 91713
+- Support Email: support@melmaa.com
+- HR Email: hr.shiftedutech@gmail.com

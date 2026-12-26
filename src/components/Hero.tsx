@@ -1,15 +1,18 @@
 import { ArrowRight, Sparkles } from 'lucide-react';
 import { scrollToSection } from '../utils/scrollToSection';
+import { trackEvent } from '../utils/analytics';
 import heroImg from '../assets/hero-students.webp';
 
 export default function Hero() {
   /** Scroll to the contact/demo booking section. */
   const scrollToContact = () => {
+    trackEvent('cta_click', { cta: 'hero_join_demo', destination: 'contact' });
     scrollToSection('contact');
   };
 
   /** Scroll to the courses/curriculum section. */
   const scrollToCourses = () => {
+    trackEvent('cta_click', { cta: 'hero_view_curriculum', destination: 'courses' });
     scrollToSection('courses');
   };
 

@@ -10,7 +10,11 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit -p tsconfig.app.json",
     "generate:og": "node scripts/generate-og-image.mjs",
-    "optimize:assets": "node scripts/optimize-assets.mjs"
+    "optimize:assets": "node scripts/optimize-assets.mjs",
+    "seo:validate": "node scripts/seo-audit.mjs",
+    "seo:audit": "node scripts/seo-audit.mjs --verbose",
+    "seo:links": "node scripts/seo-audit.mjs --only=links",
+    "seo:sitemap": "node scripts/seo-audit.mjs --only=sitemap"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.0",

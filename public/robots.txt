@@ -1,4 +1,22 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://javacourse.melmaa.tech/sitemap.xml
+# Search engine crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI search discovery crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Note: AI model-training controls (e.g., GPTBot, Google-Extended) are
+# intentionally left at default allow until an explicit business policy is chosen.
+# See docs/seo/10-GEO-AEO-STRATEGY.md for opt-out options.
+
+Sitemap: https://javacourse.melmaatech.in/sitemap.xml
